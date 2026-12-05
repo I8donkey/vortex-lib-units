@@ -1,0 +1,8 @@
+import main;
+
+print(main.m_to_km(1000.0));
+print(main.m_to_inch(1.0));
+print(main.lb_to_kg(1.0));
+print(main.celsius_to_fahrenheit(100.0));
+print(main.kelvin_to_celsius(0.0));
+print(main.deg_to_rad(180.0));

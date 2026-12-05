@@ -1,0 +1,52 @@
+import math;
+
+double INCH   = 0.0254;
+double FOOT   = 0.3048;
+double YARD   = 0.9144;
+double MILE   = 1609.344;
+double POUND  = 0.45359237;
+double OUNCE  = 0.028349523125;
+
+def m_to_km(x) { return x / 1000.0; }
+def km_to_m(x) { return x * 1000.0; }
+def m_to_cm(x) { return x * 100.0; }
+def cm_to_m(x) { return x / 100.0; }
+def m_to_mm(x) { return x * 1000.0; }
+def mm_to_m(x) { return x / 1000.0; }
+
+def m_to_inch(x) { return x / INCH; }
+def inch_to_m(x) { return x * INCH; }
+def m_to_foot(x) { return x / FOOT; }
+def foot_to_m(x) { return x * FOOT; }
+def m_to_yard(x) { return x / YARD; }
+def yard_to_m(x) { return x * YARD; }
+def m_to_mile(x) { return x / MILE; }
+def mile_to_m(x) { return x * MILE; }
+
+def kg_to_g(x) { return x * 1000.0; }
+def g_to_kg(x) { return x / 1000.0; }
+def kg_to_lb(x) { return x / POUND; }
+def lb_to_kg(x) { return x * POUND; }
+def kg_to_oz(x) { return x / OUNCE; }
+def oz_to_kg(x) { return x * OUNCE; }
+
+def celsius_to_fahrenheit(c) { return c * 9.0 / 5.0 + 32.0; }
+def fahrenheit_to_celsius(f) { return (f - 32.0) * 5.0 / 9.0; }
+
+def celsius_to_kelvin(c) {
+    double k = c + 273.15;
+    if (k < 0.0) {
+        raise ValueError("Units: temperature below absolute zero");
+    }
+    return k;
+}
+
+def kelvin_to_celsius(k) {
+    if (k < 0.0) {
+        raise ValueError("Units: kelvin must be non-negative");
+    }
+    return k - 273.15;
+}
+
+def deg_to_rad(d) { return d * math.pi / 180.0; }
+def rad_to_deg(r) { return r * 180.0 / math.pi; }
